@@ -1,0 +1,475 @@
+{
+  "profile": "radar.catalogue/0.1",
+  "id": "discovery-public-2026-12-03",
+  "entries": [
+    {
+      "id": "gf-s001",
+      "title": "PRAMĀṆA Evidence Audit",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Assess how supplied records support or dispute a claim.",
+      "operations": [
+        "evidence.assess"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python310plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Claim, source locator and evidence record"
+      ],
+      "limitations": [
+        "An external fact check requires another source."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 500,
+        "period": "month"
+      },
+      "other_prices": [],
+      "destination": "https://www.agensi.io/skills/pram-a-evidence-audit",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "gf-s002",
+      "title": "HETU Reasoning Audit",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Check a conclusion against its structured premises.",
+      "operations": [
+        "inference.audit"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python310plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Premises, conclusion and declared inference"
+      ],
+      "limitations": [
+        "Formal operations are bounded. Natural language needs interpretation."
+      ],
+      "standalone": true,
+      "optional_dependencies": [
+        "PRAMĀṆA reports"
+      ],
+      "price": {
+        "currency": "USD",
+        "minor": 500,
+        "period": "month"
+      },
+      "other_prices": [
+        {
+          "currency": "USD",
+          "minor": 5000,
+          "period": "year"
+        }
+      ],
+      "destination": "https://www.agensi.io/skills/hetu-reasoning-audit",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "gf-s003",
+      "title": "VYĀPTI Invariant Audit",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Find a counterexample or coverage gap in a finite roster.",
+      "operations": [
+        "invariant.audit"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python310plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Domain closure, members, rule and observations"
+      ],
+      "limitations": [
+        "A sample cannot establish an unrestricted universal rule."
+      ],
+      "standalone": true,
+      "optional_dependencies": [
+        "PRAMĀṆA and HETU reports"
+      ],
+      "price": {
+        "currency": "USD",
+        "minor": 900,
+        "period": "month"
+      },
+      "other_prices": [
+        {
+          "currency": "USD",
+          "minor": 9000,
+          "period": "year"
+        }
+      ],
+      "destination": "https://www.agensi.io/skills/vy-pti-invariant-audit",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "gf-s004",
+      "title": "NIGAMANA Decision Audit",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Check a concrete decision against stated release criteria.",
+      "operations": [
+        "decision.audit"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python310plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Decision, criteria, grants and evaluation time"
+      ],
+      "limitations": [
+        "A judgment does not perform an action."
+      ],
+      "standalone": true,
+      "optional_dependencies": [
+        "Evidence, deduction and invariant reports"
+      ],
+      "price": {
+        "currency": "USD",
+        "minor": 900,
+        "period": "month"
+      },
+      "other_prices": [
+        {
+          "currency": "USD",
+          "minor": 9000,
+          "period": "year"
+        }
+      ],
+      "destination": "https://www.agensi.io/skills/nigamana-decision-audit",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "gf-s005",
+      "title": "COHERENCE Governance Policy Audit",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Identify unresolved conflict in a system of declared policies.",
+      "operations": [
+        "policy.audit"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python310plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Policy scope, time, obligations, prohibitions and priority"
+      ],
+      "limitations": [
+        "Policy consistency cannot establish legal or ethical legitimacy."
+      ],
+      "standalone": true,
+      "optional_dependencies": [
+        "NIGAMANA decision report"
+      ],
+      "price": {
+        "currency": "USD",
+        "minor": 1500,
+        "period": "month"
+      },
+      "other_prices": [
+        {
+          "currency": "USD",
+          "minor": 14900,
+          "period": "year"
+        }
+      ],
+      "destination": "https://www.agensi.io/skills/coherence-governance-policy-audit",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "gf-s006",
+      "title": "LINEAGE Judgment History Audit",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Reconstruct a judgment and trace dependencies after a withdrawal.",
+      "operations": [
+        "history.replay"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python310plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Revision history, scope, effective time and retained head"
+      ],
+      "limitations": [
+        "Packet integrity alone cannot establish source authenticity."
+      ],
+      "standalone": true,
+      "optional_dependencies": [
+        "Pinned reports from the six supported upstream report forms"
+      ],
+      "price": {
+        "currency": "USD",
+        "minor": 1900,
+        "period": "month"
+      },
+      "other_prices": [
+        {
+          "currency": "USD",
+          "minor": 18900,
+          "period": "year"
+        }
+      ],
+      "destination": "https://www.agensi.io/skills/lineage-judgment-history-audit",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "tl-001",
+      "title": "Subtitle Delivery Preflight",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Find delivery problems in a set of subtitle files.",
+      "operations": [
+        "subtitle.check"
+      ],
+      "formats": [
+        "srt"
+      ],
+      "runtimes": [
+        "python"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "SRT files and declared delivery requirements"
+      ],
+      "limitations": [
+        "Input is timed text. Translation meaning needs a separate review."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 1900,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://www.agensi.io/skills/subtitle-delivery-preflight",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "tl-002",
+      "title": "Epub Publishing Inspector",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Inspect an ebook package for delivery defects.",
+      "operations": [
+        "epub.inspect"
+      ],
+      "formats": [
+        "epub"
+      ],
+      "runtimes": [
+        "python"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "EPUB package and intended delivery profile"
+      ],
+      "limitations": [
+        "A distributor makes the final acceptance decision."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 1900,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://www.agensi.io/skills/epub-publishing-inspector",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "tl-003",
+      "title": "Production Work Order Engineer",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Qualify a work order and its checkpoint ledger.",
+      "operations": [
+        "workorder.check"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Project brief or structured work order and evidence"
+      ],
+      "limitations": [
+        "Gate evidence comes from the operator."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 2900,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://www.agensi.io/skills/production-work-order-engineer",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "tl-004",
+      "title": "Digital Negative Auditor",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Compare a camera-media restore to its original manifest.",
+      "operations": [
+        "archive.compare"
+      ],
+      "formats": [
+        "manifest"
+      ],
+      "runtimes": [
+        "python"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Restored files and reference manifest"
+      ],
+      "limitations": [
+        "Coverage depends on the reference set supplied."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 3900,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://www.agensi.io/skills/digital-negative-auditor",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "tl-005",
+      "title": "Blender Material Engineer",
+      "provider": "TOONY® LABS",
+      "relationship": "producer",
+      "problem": "Review material dependencies before delivering an editable Blender asset.",
+      "operations": [
+        "material.audit"
+      ],
+      "formats": [
+        "blend"
+      ],
+      "runtimes": [
+        "blender45-python38plus"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Blender material and declared dependencies"
+      ],
+      "limitations": [
+        "The declared host requires Blender 4.5 LTS and Python 3.8 or later."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 4900,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://www.agensi.io/skills/blender-material-engineer",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "epubcheck",
+      "title": "EPUBCheck",
+      "provider": "W3C / DAISY Consortium",
+      "relationship": "third_party",
+      "problem": "Check an EPUB package against its specification.",
+      "operations": [
+        "epub.validate"
+      ],
+      "formats": [
+        "epub"
+      ],
+      "runtimes": [
+        "java"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "EPUB publication and a compatible Java runtime"
+      ],
+      "limitations": [
+        "Conformance does not test every store delivery rule."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 0,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://www.w3.org/publishing/epubcheck/",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "id": "python-sorted",
+      "title": "Python built-in sorting",
+      "provider": "Python Software Foundation",
+      "relationship": "third_party",
+      "problem": "Sort structured records by a known key using the Python standard library.",
+      "operations": [
+        "table.sort"
+      ],
+      "formats": [
+        "json"
+      ],
+      "runtimes": [
+        "python"
+      ],
+      "requires_permissions": [],
+      "inputs": [
+        "Iterable records with defined comparable keys"
+      ],
+      "limitations": [
+        "The caller must select and, if necessary, normalize the sort key."
+      ],
+      "standalone": true,
+      "optional_dependencies": [],
+      "price": {
+        "currency": "USD",
+        "minor": 0,
+        "period": "once"
+      },
+      "other_prices": [],
+      "destination": "https://docs.python.org/3/howto/sorting.html",
+      "observed_on": "2026-12-03"
+    }
+  ]
+}

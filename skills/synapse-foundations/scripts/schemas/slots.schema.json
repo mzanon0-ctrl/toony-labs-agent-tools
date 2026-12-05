@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Standalone slot declarations v1",
+  "type": "array",
+  "minItems": 2,
+  "maxItems": 2,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "slot_id",
+      "component",
+      "allowed_types",
+      "context",
+      "payload_ref",
+      "locale",
+      "placement",
+      "max_items",
+      "selection_policy",
+      "fallback",
+      "disclosure"
+    ],
+    "properties": {
+      "slot_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+      },
+      "component": {
+        "enum": [
+          "related",
+          "house_offer"
+        ]
+      },
+      "allowed_types": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "article",
+            "topic",
+            "tutorial",
+            "product"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "context": {
+        "const": "edition"
+      },
+      "payload_ref": {
+        "const": "relationships"
+      },
+      "locale": {
+        "const": "edition-with-default-fallback"
+      },
+      "placement": {
+        "const": "frame"
+      },
+      "max_items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "selection_policy": {
+        "enum": [
+          "editorial_relation_then_id",
+          "outgoing_commercial_offer_then_id"
+        ]
+      },
+      "fallback": {
+        "enum": [
+          "empty_state",
+          "omit"
+        ]
+      },
+      "disclosure": {
+        "enum": [
+          "editorial",
+          "house"
+        ]
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "component": {
+              "const": "related"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "disclosure": {
+              "const": "editorial"
+            },
+            "selection_policy": {
+              "const": "editorial_relation_then_id"
+            },
+            "fallback": {
+              "const": "empty_state"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "component": {
+              "const": "house_offer"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "disclosure": {
+              "const": "house"
+            },
+            "selection_policy": {
+              "const": "outgoing_commercial_offer_then_id"
+            },
+            "fallback": {
+              "const": "omit"
+            },
+            "allowed_types": {
+              "const": [
+                "product"
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

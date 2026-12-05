@@ -1,0 +1,35 @@
+[
+  {
+    "slot_id": "reading-links",
+    "component": "related",
+    "allowed_types": [
+      "article",
+      "topic",
+      "tutorial",
+      "product"
+    ],
+    "context": "edition",
+    "payload_ref": "relationships",
+    "locale": "edition-with-default-fallback",
+    "placement": "frame",
+    "max_items": 6,
+    "selection_policy": "editorial_relation_then_id",
+    "fallback": "empty_state",
+    "disclosure": "editorial"
+  },
+  {
+    "slot_id": "publisher-offer",
+    "component": "house_offer",
+    "allowed_types": [
+      "product"
+    ],
+    "context": "edition",
+    "payload_ref": "relationships",
+    "locale": "edition-with-default-fallback",
+    "placement": "frame",
+    "max_items": 1,
+    "selection_policy": "outgoing_commercial_offer_then_id",
+    "fallback": "omit",
+    "disclosure": "house"
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "format": "synapse-foundations/source/v1",
+  "origin": "https://example.test",
+  "locales": [
+    "en",
+    "de"
+  ],
+  "default_locale": "en",
+  "home": "drawer-index",
+  "names": {
+    "en": "The Paper Index",
+    "de": "Das Papierregister"
+  },
+  "sections": {
+    "reference": {
+      "frame": "reading",
+      "labels": {
+        "en": "Collection notes",
+        "de": "Sammlungsnotizen"
+      }
+    },
+    "workshop": {
+      "frame": "working",
+      "labels": {
+        "en": "Card workshop",
+        "de": "Kartenwerkstatt"
+      }
+    }
+  },
+  "frames": {
+    "reading": [
+      "content",
+      "related",
+      "provenance"
+    ],
+    "working": [
+      "content",
+      "related",
+      "house_offer",
+      "provenance"
+    ]
+  },
+  "provenance": {
+    "id": "paper-index-original",
+    "creator": "TOONY LABS",
+    "notes": {
+      "en": "This fictional collection, teaching text and card design were written for the Paper Index example. PC-04 illustrates the exercise.",
+      "de": "Sammlung, Lehrtexte und Kartenvorlage wurden für das Beispiel Papierregister entwickelt. PC-04 dient als Übungskennung."
+    }
+  },
+  "nodes": [
+    {
+      "id": "drawer-index",
+      "type": "topic",
+      "section": "reference",
+      "visibility": "public",
+      "status": "published",
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "editions": {
+        "en": {
+          "slug": "paper-index",
+          "title": "A paper index for a small collection",
+          "summary": "A four-page catalogue you can carry between a shelf, a printout and a browser.",
+          "teaser": "Start with the index",
+          "navigation": "Browse the paper index",
+          "body": "bodies/drawer-index.en.md"
+        },
+        "de": {
+          "slug": "papierregister",
+          "title": "Ein Papierregister für eine kleine Sammlung",
+          "summary": "Vier Seiten verbinden die Schublade, den Ausdruck und das Register im Browser.",
+          "teaser": "Mit dem Register beginnen",
+          "navigation": "Das Papierregister öffnen",
+          "body": "bodies/drawer-index.de.md"
+        }
+      }
+    },
+    {
+      "id": "durable-label",
+      "type": "article",
+      "section": "reference",
+      "visibility": "public",
+      "status": "published",
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "editions": {
+        "en": {
+          "slug": "the-label-that-stays",
+          "title": "The label that stays when a drawer moves",
+          "summary": "Give an object a stable reference. Write its changing shelf position in a separate field.",
+          "teaser": "A label that survives a move",
+          "navigation": "Read the labeling note",
+          "body": "bodies/durable-label.en.md"
+        },
+        "de": {
+          "slug": "das-bleibende-etikett",
+          "title": "Ein Etikett für jeden Standort",
+          "summary": "Ein fester Verweis identifiziert das Stück. Der aktuelle Standort steht in einem eigenen Feld.",
+          "teaser": "Dasselbe Etikett nach dem Umzug",
+          "navigation": "Den Beitrag über Etiketten lesen",
+          "body": "bodies/durable-label.de.md"
+        }
+      }
+    },
+    {
+      "id": "make-a-card",
+      "type": "tutorial",
+      "section": "workshop",
+      "visibility": "public",
+      "status": "published",
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "editions": {
+        "en": {
+          "slug": "make-a-drawer-card",
+          "title": "Make a drawer card in three entries",
+          "summary": "Write a reference, a short description and a location, then test whether the card still works after a move.",
+          "teaser": "Make your first drawer card",
+          "navigation": "Try the three-entry exercise",
+          "body": "bodies/make-a-card.en.md"
+        },
+        "de": {
+          "slug": "schubladenkarte-anlegen",
+          "title": "Eine Schubladenkarte mit drei Einträgen anlegen",
+          "summary": "Kennung, Kurzbeschreibung und Standort genügen. Ein Probelauf zeigt, was sich beim Umräumen ändert.",
+          "teaser": "Die erste Schubladenkarte anlegen",
+          "navigation": "Die Anleitung mit drei Einträgen ausprobieren",
+          "body": "bodies/make-a-card.de.md"
+        }
+      }
+    },
+    {
+      "id": "blank-card",
+      "type": "product",
+      "section": "workshop",
+      "visibility": "public",
+      "status": "published",
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "editions": {
+        "en": {
+          "slug": "blank-drawer-card",
+          "title": "Blank drawer card",
+          "summary": "A small plain-text template for a card you can fill in or print.",
+          "teaser": "Download the blank card",
+          "navigation": "Open the printable card",
+          "body": "bodies/blank-card.en.md",
+          "download_lines": [
+            "Reference:",
+            "Description:",
+            "Location:"
+          ]
+        },
+        "de": {
+          "slug": "kartenvorlage",
+          "title": "Vorlage für eine Schubladenkarte",
+          "summary": "Eine kleine Textvorlage zum Ausfüllen oder Ausdrucken.",
+          "teaser": "Die leere Karte herunterladen",
+          "navigation": "Die Druckvorlage öffnen",
+          "body": "bodies/blank-card.de.md",
+          "download_lines": [
+            "Kennung:",
+            "Beschreibung:",
+            "Standort:"
+          ]
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "durable-label",
+      "relation": "related_topic",
+      "to": "drawer-index",
+      "visibility": "public"
+    },
+    {
+      "from": "make-a-card",
+      "relation": "related_topic",
+      "to": "drawer-index",
+      "visibility": "public"
+    },
+    {
+      "from": "make-a-card",
+      "relation": "explains",
+      "to": "durable-label",
+      "visibility": "public"
+    },
+    {
+      "from": "make-a-card",
+      "relation": "commercial_offer",
+      "to": "blank-card",
+      "visibility": "public"
+    }
+  ]
+}

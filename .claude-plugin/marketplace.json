@@ -1,0 +1,28 @@
+{
+  "name": "toony-labs-agent-tools",
+  "description": "Two offline tools for capability selection and building a multilingual starter website.",
+  "owner": {
+    "name": "TOONY LABS",
+    "url": "https://toony-labs.mza91.chatgpt.site/en/"
+  },
+  "plugins": [
+    {
+      "name": "grafane-radar",
+      "version": "0.1.0",
+      "description": "Compare a task with the tools you already have and identify a sufficient option.",
+      "homepage": "https://toony-labs.mza91.chatgpt.site/en/products/radar/",
+      "source": "./skills/grafane-radar",
+      "skills": ["./"],
+      "strict": false
+    },
+    {
+      "name": "synapse-foundations",
+      "version": "1.0.0",
+      "description": "Build a small multilingual website and its discovery files from local JSON content.",
+      "homepage": "https://toony-labs.mza91.chatgpt.site/en/products/synapse-foundations/",
+      "source": "./skills/synapse-foundations",
+      "skills": ["./"],
+      "strict": false
+    }
+  ]
+}

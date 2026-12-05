@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SYNAPSE Foundations public edition v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "visibility",
+    "id",
+    "type",
+    "section",
+    "locale",
+    "version",
+    "updated",
+    "canonical",
+    "title",
+    "summary",
+    "source",
+    "alternates",
+    "relationships",
+    "placements",
+    "corrections"
+  ],
+  "properties": {
+    "format": {
+      "const": "synapse-foundations/edition/v1"
+    },
+    "visibility": {
+      "const": "public"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "type": {
+      "enum": [
+        "article",
+        "topic",
+        "tutorial",
+        "product"
+      ]
+    },
+    "section": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "locale": {
+      "enum": [
+        "en",
+        "de"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "canonical": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "alternates": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "propertyNames": {
+        "enum": [
+          "en",
+          "de"
+        ]
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relationship"
+      },
+      "minItems": 0
+    },
+    "placements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slot_id",
+          "component",
+          "disclosure",
+          "fallback",
+          "selected"
+        ],
+        "properties": {
+          "slot_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "component": {
+            "enum": [
+              "related",
+              "house_offer"
+            ]
+          },
+          "disclosure": {
+            "enum": [
+              "editorial",
+              "house"
+            ]
+          },
+          "fallback": {
+            "enum": [
+              "empty_state",
+              "omit"
+            ]
+          },
+          "selected": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/relationship"
+            },
+            "minItems": 0
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "version",
+          "date",
+          "note"
+        ],
+        "properties": {
+          "version": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "relation",
+        "asserted_relation",
+        "target_id",
+        "target_locale",
+        "target_url"
+      ],
+      "properties": {
+        "direction": {
+          "enum": [
+            "incoming",
+            "outgoing"
+          ]
+        },
+        "relation": {
+          "enum": [
+            "related_topic",
+            "topic_for",
+            "explains",
+            "explained_by",
+            "commercial_offer",
+            "offered_with"
+          ]
+        },
+        "asserted_relation": {
+          "enum": [
+            "related_topic",
+            "explains",
+            "commercial_offer"
+          ]
+        },
+        "target_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "target_locale": {
+          "enum": [
+            "en",
+            "de"
+          ]
+        },
+        "target_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    }
+  }
+}

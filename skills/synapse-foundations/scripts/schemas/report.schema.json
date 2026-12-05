@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SYNAPSE Foundations CLI success report v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "product",
+    "version",
+    "public_nodes",
+    "public_edges",
+    "editions",
+    "homepages",
+    "downloads",
+    "html_pages",
+    "manifests",
+    "files",
+    "tree_sha256"
+  ],
+  "properties": {
+    "product": {
+      "const": "SYN-S000"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "public_nodes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "public_edges": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "editions": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "homepages": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "downloads": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "html_pages": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "manifests": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "files": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tree_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

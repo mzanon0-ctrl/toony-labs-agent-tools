@@ -1,0 +1,23 @@
+{
+  "schema": "toony.portable-editions/1",
+  "edition_date": "2026-12-05",
+  "issuer": "TOONY LABS",
+  "editions": [
+    {
+      "id": "GF-S000", "name": "GRÅFANE RADAR", "skill": "grafane-radar", "version": "0.1.0",
+      "licence": "MIT", "path": "skills/grafane-radar", "entry_point": "scripts/radar.py",
+      "first_run": "python -I -B scripts/radar.py assess < examples/existing-tool.json",
+      "runtime": "Python 3.10+ standard library", "network": "none", "acquisition_charge": 0,
+      "supported_scope": "One independent declared task requirement and the bundled catalogue. No installation or purchase authority.",
+      "full_agensi_edition": "https://www.agensi.io/skills/radar-agent-capability-gap-assessment"
+    },
+    {
+      "id": "SYN-S000", "name": "SYNAPSE Foundations", "skill": "synapse-foundations", "version": "1.0.0",
+      "licence": "MIT", "path": "skills/synapse-foundations", "entry_point": "scripts/build.py",
+      "first_run": "python -I -B scripts/build.py --source examples/paper-index --out ../paper-index-site",
+      "runtime": "Python 3.10+ standard library", "network": "none", "acquisition_charge": 0,
+      "supported_scope": "English/German offline static publication with typed local inputs. Owner-selected source and output.",
+      "full_agensi_edition": "https://www.agensi.io/skills/synapse-foundations"
+    }
+  ]
+}

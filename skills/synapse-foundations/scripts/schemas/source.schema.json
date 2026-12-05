@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SYNAPSE Foundations authoring records v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "origin",
+    "locales",
+    "default_locale",
+    "home",
+    "names",
+    "sections",
+    "frames",
+    "provenance",
+    "nodes",
+    "edges"
+  ],
+  "properties": {
+    "format": {
+      "const": "synapse-foundations/source/v1"
+    },
+    "origin": {
+      "type": "string",
+      "pattern": "^https://[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+    },
+    "locales": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "en",
+          "de"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "default_locale": {
+      "enum": [
+        "en",
+        "de"
+      ]
+    },
+    "home": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "names": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 4000
+      },
+      "propertyNames": {
+        "enum": [
+          "en",
+          "de"
+        ]
+      }
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "frame",
+          "labels"
+        ],
+        "properties": {
+          "frame": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "labels": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "propertyNames": {
+              "enum": [
+                "en",
+                "de"
+              ]
+            }
+          }
+        }
+      },
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+      }
+    },
+    "frames": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "content",
+            "related",
+            "house_offer",
+            "provenance"
+          ]
+        },
+        "minItems": 2,
+        "uniqueItems": true
+      },
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "creator",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "creator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "notes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "propertyNames": {
+            "enum": [
+              "en",
+              "de"
+            ]
+          }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "minItems": 1
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edge"
+      },
+      "minItems": 0
+    }
+  },
+  "$defs": {
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "title",
+        "summary",
+        "teaser",
+        "navigation",
+        "body"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "teaser": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "navigation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "body": {
+          "type": "string",
+          "pattern": "^bodies/[a-z0-9][a-z0-9.-]*\\.md$"
+        },
+        "download_lines": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 60,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000,
+            "pattern": "^[^\\n\\r]+$"
+          }
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "section",
+        "visibility",
+        "status",
+        "version",
+        "updated",
+        "editions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "type": {
+          "enum": [
+            "article",
+            "topic",
+            "tutorial",
+            "product"
+          ]
+        },
+        "section": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "status": {
+          "enum": [
+            "published",
+            "draft"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "editions": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/edition"
+          },
+          "propertyNames": {
+            "enum": [
+              "en",
+              "de"
+            ]
+          }
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "version",
+              "date",
+              "notes"
+            ],
+            "properties": {
+              "version": {
+                "type": "string",
+                "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+              },
+              "date": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "notes": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4000
+                },
+                "propertyNames": {
+                  "enum": [
+                    "en",
+                    "de"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "relation",
+        "to",
+        "visibility"
+      ],
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "relation": {
+          "enum": [
+            "related_topic",
+            "explains",
+            "commercial_offer"
+          ]
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        }
+      }
+    }
+  }
+}

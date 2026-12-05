@@ -1,0 +1,62 @@
+{
+  "profile": "radar.request/0.1",
+  "task": {
+    "profile": "radar.task/0.1",
+    "id": "desk",
+    "category": "publishing",
+    "objective": "Inspect a delivered EPUB for container and metadata defects.",
+    "constraints": [],
+    "requirements": [
+      {
+        "id": "review",
+        "operation": "epub.inspect",
+        "output": "A local delivery report",
+        "format": "epub",
+        "runtime": "python",
+        "permission": null,
+        "reliability": "demonstrated",
+        "acceptance": [
+          "Report broken chapter links"
+        ],
+        "resources": [
+          "book"
+        ],
+        "depends_on": [],
+        "failure": "A bad package can be rejected at delivery."
+      }
+    ],
+    "budget": {
+      "currency": "USD",
+      "minor": 2000,
+      "period": "once"
+    },
+    "frequency": "monthly",
+    "expected_benefits": [
+      {
+        "measure": "Avoid a repeat manual inspection",
+        "amount": 20,
+        "unit": "minutes per delivery",
+        "basis": "Editorial desk time study supplied by caller"
+      }
+    ],
+    "interpretation": "caller_structured"
+  },
+  "inventory": {
+    "profile": "radar.inventory/0.1",
+    "completeness": "closed",
+    "tools": [],
+    "resources": [
+      {
+        "id": "book",
+        "state": "missing"
+      }
+    ],
+    "permissions": [],
+    "runtimes": [
+      {
+        "id": "python",
+        "state": "available"
+      }
+    ]
+  }
+}

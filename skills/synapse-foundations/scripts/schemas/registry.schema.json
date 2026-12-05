@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SYNAPSE Foundations public registry v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "visibility",
+    "nodes",
+    "edges"
+  ],
+  "properties": {
+    "format": {
+      "const": "synapse-foundations/registry/v1"
+    },
+    "visibility": {
+      "const": "public"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "version",
+          "editions"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "type": {
+            "enum": [
+              "article",
+              "topic",
+              "tutorial",
+              "product"
+            ]
+          },
+          "version": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+          },
+          "editions": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "propertyNames": {
+              "enum": [
+                "en",
+                "de"
+              ]
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "from",
+          "relation",
+          "to",
+          "visibility"
+        ],
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "relation": {
+            "enum": [
+              "related_topic",
+              "explains",
+              "commercial_offer"
+            ]
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "visibility": {
+            "const": "public"
+          }
+        }
+      },
+      "minItems": 0
+    }
+  }
+}
