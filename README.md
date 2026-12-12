@@ -25,3 +25,17 @@ Use the installation procedure documented for your host. For a manual project in
 Keep the exact release and SHA-256 from the installed copy. To update, review the new release and its manifest, then replace only that skill directory in your chosen project. To remove a manually copied skill, remove only its project copy. For a host-managed installation, use the host's remove command. A moving branch may change between installations.
 
 See [support](SUPPORT.md), [security reporting](SECURITY.md) and [the licence](LICENSE). Product names identify their respective publishers. Paid Agensi products have separate licences and purchase terms.
+
+## TOONY PRIMITIVE
+
+[The Primitive Web](https://toony-labs.mza91.chatgpt.site/en/knowledge/the-primitive-web/) follows one catalogue entry from drawer B to drawer C. Read it in [English](https://toony-labs.mza91.chatgpt.site/en/knowledge/the-primitive-web/), [Deutsch](https://toony-labs.mza91.chatgpt.site/de/knowledge/the-primitive-web/), [Italiano](https://toony-labs.mza91.chatgpt.site/it/knowledge/the-primitive-web/), [हिन्दी](https://toony-labs.mza91.chatgpt.site/hi/knowledge/the-primitive-web/), [简体中文](https://toony-labs.mza91.chatgpt.site/zh-hans/knowledge/the-primitive-web/) or [繁體中文](https://toony-labs.mza91.chatgpt.site/zh-hant/knowledge/the-primitive-web/).
+
+[Download the field kit](https://toony-labs.mza91.chatgpt.site/downloads/toony-primitive-01.zip) to open the bilingual example from disk. For source only, use the [MIT release](https://github.com/mzanon0-ctrl/toony-labs-agent-tools/releases/tag/synapse-foundations-v1.0.0). The kit includes a copy of that unchanged release. [SYNAPSE records and kit checksum](https://toony-labs.mza91.chatgpt.site/discovery/primitive/v1/index.json) · [Interactive demonstration](https://toony-labs.mza91.chatgpt.site/en/synapse/in-action/).
+
+| Product | Worked example | Agensi |
+| --- | --- | --- |
+| [SYNAPSE Foundations](https://toony-labs.mza91.chatgpt.site/en/products/synapse-foundations/) · SYN-S000 | [Build a bilingual site](https://toony-labs.mza91.chatgpt.site/en/knowledge/build-a-readable-website/) | [Free](https://www.agensi.io/skills/synapse-foundations) |
+| [SYNAPSE Discovery Auditor](https://toony-labs.mza91.chatgpt.site/en/products/discovery-auditor/) · SYN-S001 | [Check a local HTML export](https://toony-labs.mza91.chatgpt.site/en/knowledge/audit-a-site-export/) | [US$5 once](https://www.agensi.io/skills/synapse-discovery-auditor) |
+| [SYNAPSE Sitemap Engineer](https://toony-labs.mza91.chatgpt.site/en/products/sitemap-engineer/) · SYN-S002 | [Validate a public URL inventory](https://toony-labs.mza91.chatgpt.site/en/knowledge/build-a-public-sitemap/) | [US$5 once](https://www.agensi.io/skills/synapse-sitemap-engineer) |
+
+TOONY LABS publishes these instruments and sells the two paid skills on Agensi. The paid skills are independent, optional products. Their code is absent from this repository. The MIT licence here covers the open edition of Foundations. Each Agensi distribution comes with its own terms. Prices checked 13 December 2026.
