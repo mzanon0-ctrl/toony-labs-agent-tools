@@ -1,6 +1,6 @@
 {
   "name": "toony-labs-agent-tools",
-  "description": "Two offline tools for capability selection and building a multilingual starter website.",
+  "description": "Offline tools for capability selection, multilingual publishing and first-party promotion audits.",
   "owner": {
     "name": "TOONY LABS",
     "url": "https://toony-labs.mza91.chatgpt.site/en/"
@@ -21,6 +21,14 @@
       "description": "Build a small multilingual website and its discovery files from local JSON content.",
       "homepage": "https://toony-labs.mza91.chatgpt.site/en/products/synapse-foundations/",
       "source": "./skills/synapse-foundations",
+      "skills": ["./"],
+      "strict": false
+    },
+    {
+      "name": "promomap",
+      "version": "0.1.0",
+      "description": "Check saved pages for disclosed first-party promotions and compare them with a placement map.",
+      "source": "./skills/promomap",
       "skills": ["./"],
       "strict": false
     }

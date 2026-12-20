@@ -1,6 +1,6 @@
 {
   "schema": "toony.portable-editions/1",
-  "edition_date": "2026-12-05",
+  "edition_date": "2026-12-20",
   "issuer": "TOONY LABS",
   "editions": [
     {
@@ -18,6 +18,13 @@
       "runtime": "Python 3.10+ standard library", "network": "none", "acquisition_charge": 0,
       "supported_scope": "English/German offline static publication with typed local inputs. Owner-selected source and output.",
       "full_agensi_edition": "https://www.agensi.io/skills/synapse-foundations"
+    },
+    {
+      "id": "SYN-PROMOMAP", "name": "PROMOMAP", "skill": "promomap", "version": "0.1.0",
+      "licence": "MIT", "path": "skills/promomap", "entry_point": "scripts/promomap.py",
+      "first_run": "python -I -B scripts/promomap.py audit assets/demo/map.json assets/demo/observations.json",
+      "runtime": "Python 3.10+ standard library", "network": "none", "acquisition_charge": 0,
+      "supported_scope": "Local audit of disclosed first-party promotions in supplied HTML, inventory and authorized aggregate imports. The examples are fictional."
     }
   ]
 }

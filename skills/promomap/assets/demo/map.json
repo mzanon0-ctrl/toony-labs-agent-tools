@@ -1,0 +1,35 @@
+{
+  "schema": "synapse.promomap/1",
+  "revision": 1,
+  "verified_at": "2026-12-20T00:00:00Z",
+  "placements": [
+    {
+      "promo_id": "promo-example-001",
+      "page_id": "example-article",
+      "slot": "slot_article_post_sources",
+      "product_id": "tool-001",
+      "relation": "housePromotion",
+      "locale": "en",
+      "placement_url": "https://journal.example/en/article/example/#slot_article_post_sources",
+      "target_url": "https://shop.example/en/products/source-auditor/",
+      "disclosure": "From our own shop",
+      "link_rel": [
+        "sponsored"
+      ]
+    },
+    {
+      "promo_id": "promo-example-001",
+      "page_id": "example-article",
+      "slot": "slot_article_post_sources",
+      "product_id": "tool-001",
+      "relation": "housePromotion",
+      "locale": "de",
+      "placement_url": "https://journal.example/de/article/example/#slot_article_post_sources",
+      "target_url": "https://shop.example/de/products/source-auditor/",
+      "disclosure": "Aus unserem eigenen Shop",
+      "link_rel": [
+        "sponsored"
+      ]
+    }
+  ]
+}

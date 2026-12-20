@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROMOMAP private measurement v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "data_class",
+    "map_sha256",
+    "window_start",
+    "window_end",
+    "source",
+    "method",
+    "basis",
+    "window_membership_attested",
+    "rows"
+  ],
+  "properties": {
+    "schema": {
+      "const": "synapse.promo-measurement/1"
+    },
+    "data_class": {
+      "enum": [
+        "synthetic",
+        "approved_aggregate"
+      ]
+    },
+    "map_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "window_start": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "window_end": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "basis": {
+      "enum": [
+        "qualified_same_cohort",
+        "aggregate_counts_only"
+      ]
+    },
+    "window_membership_attested": {
+      "const": true
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "promo_id",
+          "page_id",
+          "slot",
+          "product_id",
+          "locale",
+          "impressions",
+          "clicks",
+          "attributed_orders",
+          "net_sales_minor",
+          "approved_commission_minor",
+          "currency"
+        ],
+        "properties": {
+          "promo_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "page_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "slot": {
+            "type": "string",
+            "minLength": 1
+          },
+          "product_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "impressions": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "clicks": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "attributed_orders": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "net_sales_minor": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "approved_commission_minor": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "currency": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[A-Z]{3}$"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,11 +1,12 @@
 # TOONY LABS agent tools
 
-Two offline tools for choosing an existing capability and building an agent-readable website. Each directory is a portable Agent Skill. Bring a local Python interpreter and a host that can run a process when you want to execute the examples.
+Choose an existing capability, build an agent-readable website or check that a disclosed promotion matches its saved HTML. All three tools work offline. Each directory is a portable Agent Skill. Bring a local Python interpreter and a host that can run a process when you want to execute the examples.
 
 | Skill | First result | Version |
 | --- | --- | --- |
 | [GRÅFANE RADAR](skills/grafane-radar/SKILL.md) | Check whether a local EPUB inspector already satisfies an editor's acceptance criteria | 0.1.0 |
 | [SYNAPSE Foundations](skills/synapse-foundations/SKILL.md) | Generate and open a bilingual website with eight edition manifests | 1.0.0 |
+| [PROMOMAP](skills/promomap/README.md) | Check disclosures, product links and placement identities on two saved pages | 0.1.0 |
 
 ## Try a pinned checkout
 
@@ -14,9 +15,10 @@ Use the Git commit identified by the release you intend to run. From the reposit
 ```sh
 python -I -B skills/grafane-radar/scripts/radar.py assess < skills/grafane-radar/examples/existing-tool.json
 python -I -B skills/synapse-foundations/scripts/build.py --source skills/synapse-foundations/examples/paper-index --out ../paper-index-site
+python -I -B skills/promomap/scripts/promomap.py audit skills/promomap/assets/demo/map.json skills/promomap/assets/demo/observations.json
 ```
 
-The first command reports `use_existing` for the supplied `house-checker`. The second writes 24 files. Open `../paper-index-site/index.html`. The [public catalogue](catalogue/editions.json) lists the versions, dependencies and entry points.
+The first command reports `use_existing` for the supplied `house-checker`. The second writes 24 files. The third reports two passes for fictional English and German pages. Open `../paper-index-site/index.html`. The [public catalogue](catalogue/editions.json) lists the versions, dependencies and entry points.
 
 ## Install into an agent
 

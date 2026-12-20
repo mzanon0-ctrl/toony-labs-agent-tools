@@ -1,0 +1,31 @@
+{
+  "schema": "synapse.promomap.observations/1",
+  "data_class": "synthetic",
+  "map_sha256": "08cf4ece8d63014a9b43508668b6f1d94c178c65cd7a7a156a416d5409c8b68e",
+  "page_origins": [
+    "https://journal.example"
+  ],
+  "catalogue": {
+    "tool-001": {
+      "en": "https://shop.example/en/products/source-auditor/",
+      "de": "https://shop.example/de/products/source-auditor/"
+    }
+  },
+  "records": [
+    {
+      "placement_url": "https://journal.example/en/article/example/#slot_article_post_sources",
+      "html_file": "en.html",
+      "sha256": "967002f82ea7cd7e245944258739c9b053e04575248f503b9aa013769fdaf540",
+      "badge": "Advertisement"
+    },
+    {
+      "placement_url": "https://journal.example/de/article/example/#slot_article_post_sources",
+      "html_file": "de.html",
+      "sha256": "4a60c8580cdeac68f77adfa06f233dc7b21f4f9c32f8a611d2245f3a0c07f4ed",
+      "badge": "Werbung"
+    }
+  ],
+  "catalogue_origins": [
+    "https://shop.example"
+  ]
+}

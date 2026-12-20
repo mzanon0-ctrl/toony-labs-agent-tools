@@ -1,0 +1,39 @@
+{
+  "schema": "synapse.promo-measurement/1",
+  "data_class": "synthetic",
+  "map_sha256": "08cf4ece8d63014a9b43508668b6f1d94c178c65cd7a7a156a416d5409c8b68e",
+  "window_start": "2026-12-20T00:00:00Z",
+  "window_end": "2026-12-21T00:00:00Z",
+  "source": "Fictional teaching fixture; no real collection",
+  "method": "Illustrative qualified exposure and click-event counts; no sales attribution",
+  "basis": "qualified_same_cohort",
+  "window_membership_attested": true,
+  "rows": [
+    {
+      "promo_id": "promo-example-001",
+      "page_id": "example-article",
+      "slot": "slot_article_post_sources",
+      "product_id": "tool-001",
+      "locale": "en",
+      "impressions": 100,
+      "clicks": 4,
+      "attributed_orders": null,
+      "net_sales_minor": null,
+      "approved_commission_minor": null,
+      "currency": null
+    },
+    {
+      "promo_id": "promo-example-001",
+      "page_id": "example-article",
+      "slot": "slot_article_post_sources",
+      "product_id": "tool-001",
+      "locale": "de",
+      "impressions": null,
+      "clicks": null,
+      "attributed_orders": null,
+      "net_sales_minor": null,
+      "approved_commission_minor": null,
+      "currency": null
+    }
+  ]
+}
