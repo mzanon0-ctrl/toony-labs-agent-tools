@@ -1,0 +1,48 @@
+{
+  "registry": {
+    "schema": "toony.dialwheel/1",
+    "revision": 2,
+    "topics": {
+      "workshop": {
+        "hashtag": "#PrintWorkshop",
+        "hashtags": {"en": "#PrintWorkshop", "de": "#Druckwerkstatt"},
+        "labels": {"en": "Print workshop", "de": "Druckwerkstatt"}
+      },
+      "relief": {
+        "hashtag": "#Linocut",
+        "hashtags": {"en": "#Linocut", "de": "#Linolschnitt"},
+        "labels": {"en": "Linocut", "de": "Linolschnitt"}
+      },
+      "stock": {
+        "hashtag": "#Paper",
+        "hashtags": {"en": "#Paper", "de": "#Papier"},
+        "labels": {"en": "Paper", "de": "Papier"}
+      },
+      "studio": {
+        "hashtag": "#NorthStudio",
+        "hashtags": {"en": "#NorthStudio", "de": "#AtelierNord"},
+        "labels": {"en": "North Studio", "de": "Atelier Nord"}
+      }
+    },
+    "articles": {
+      "first-print": {
+        "roles": {"series": "workshop", "subject": "relief", "context": "stock", "entity": "studio"}
+      }
+    }
+  },
+  "candidate": {
+    "id": "first-print",
+    "locale": "de",
+    "proof": {
+      "dialwheel_revision": 2,
+      "topic_ids": ["workshop", "relief", "stock", "studio"]
+    }
+  },
+  "routes": {
+    "workshop": {"href": "/de/druckwerkstatt/", "label": "Druckwerkstatt"},
+    "relief": {"href": "/de/linolschnitt/", "label": "Linolschnitt"},
+    "stock": {"href": "/de/papier/", "label": "Papier"},
+    "studio": {"href": "/de/nord/", "label": "Atelier Nord"}
+  },
+  "observed_terms": ["linolschnitt", "#Engraving"]
+}

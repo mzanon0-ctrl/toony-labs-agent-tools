@@ -1,6 +1,6 @@
 {
   "name": "toony-labs-agent-tools",
-  "description": "Offline tools for capability selection, multilingual publishing and first-party promotion audits.",
+  "description": "Offline tools for editorial workflows, multilingual publishing, capability selection and disclosed promotions.",
   "owner": {
     "name": "TOONY LABS",
     "url": "https://toony-labs.mza91.chatgpt.site/en/"
@@ -12,7 +12,9 @@
       "description": "Compare a task with the tools you already have and identify a sufficient option.",
       "homepage": "https://toony-labs.mza91.chatgpt.site/en/products/radar/",
       "source": "./skills/grafane-radar",
-      "skills": ["./"],
+      "skills": [
+        "./"
+      ],
       "strict": false
     },
     {
@@ -21,7 +23,9 @@
       "description": "Build a small multilingual website and its discovery files from local JSON content.",
       "homepage": "https://toony-labs.mza91.chatgpt.site/en/products/synapse-foundations/",
       "source": "./skills/synapse-foundations",
-      "skills": ["./"],
+      "skills": [
+        "./"
+      ],
       "strict": false
     },
     {
@@ -29,7 +33,59 @@
       "version": "0.1.0",
       "description": "Check saved pages for disclosed first-party promotions and compare them with a placement map.",
       "source": "./skills/promomap",
-      "skills": ["./"],
+      "skills": [
+        "./"
+      ],
+      "strict": false
+    },
+    {
+      "name": "scm-preflight",
+      "version": "0.1.0",
+      "description": "Check a proposed text release against occupied slots and unresolved reservations.",
+      "source": "./skills/scm-preflight",
+      "skills": [
+        "./"
+      ],
+      "strict": false
+    },
+    {
+      "name": "channel-clock",
+      "version": "0.1.0",
+      "description": "Check local-day limits, repeated media and real elapsed time across clock changes.",
+      "source": "./skills/channel-clock",
+      "skills": [
+        "./"
+      ],
+      "strict": false
+    },
+    {
+      "name": "channel-catalogue",
+      "version": "0.1.0",
+      "description": "Reconcile repeated feed rows against direct IDs and find incomplete translations.",
+      "source": "./skills/channel-catalogue",
+      "skills": [
+        "./"
+      ],
+      "strict": false
+    },
+    {
+      "name": "dialwheel",
+      "version": "0.1.0",
+      "description": "Verify four approved topic roles, localized labels and aggregate hashtag spellings.",
+      "source": "./skills/dialwheel",
+      "skills": [
+        "./"
+      ],
+      "strict": false
+    },
+    {
+      "name": "mosaik",
+      "version": "0.1.0",
+      "description": "Check a nine-panel grid and prepare an ordered private plan or hold the entire group.",
+      "source": "./skills/mosaik",
+      "skills": [
+        "./"
+      ],
       "strict": false
     }
   ]

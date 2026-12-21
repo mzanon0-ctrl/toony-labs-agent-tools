@@ -1,5 +1,9 @@
 # Changelog
 
+## Editorial tools 0.1.0 · 21 December 2026
+
+Five independent Agent Skills cover release checks, calendar and catalogue reconciliation, topic review and grid planning. Each includes synthetic inputs, local configuration and offline tests.
+
 ## PROMOMAP 0.1.0 · 20 December 2026
 
 - Compare disclosed first-party offers in saved HTML against a versioned placement map.

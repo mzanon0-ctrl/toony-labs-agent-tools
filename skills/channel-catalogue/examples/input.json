@@ -1,0 +1,60 @@
+{
+  "owner": "demo-desk",
+  "videos": [
+    {
+      "id": "demo-a",
+      "owner": "demo-desk",
+      "default": "en",
+      "title": "Ink",
+      "description": "A blue print.",
+      "localizations": {
+        "de": {
+          "title": "Tinte",
+          "description": "Ein blauer Druck."
+        }
+      }
+    },
+    {
+      "id": "demo-b",
+      "owner": "demo-desk",
+      "default": "en-GB",
+      "title": "Paper",
+      "description": "Cutting a sheet.",
+      "localizations": {
+        "de": {
+          "title": "Papier",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "demo-c",
+      "owner": "demo-desk",
+      "default": "de",
+      "title": "Licht",
+      "description": "Am Fenster.",
+      "localizations": {}
+    }
+  ],
+  "pages": [
+    [
+      {
+        "owner": "demo-desk",
+        "item_id": "a1",
+        "video_id": "demo-a"
+      },
+      {
+        "owner": "demo-desk",
+        "item_id": "b1",
+        "video_id": "demo-b"
+      }
+    ],
+    [
+      {
+        "owner": "demo-desk",
+        "item_id": "a1",
+        "video_id": "demo-a"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "composition_id": "palette-study",
+  "execution_enabled": false,
+  "visual_verified": true,
+  "master": {
+    "path": "palette.svg",
+    "sha256": "0fe13630ace28f77a21b3bc5af20834c57f98dd41417cc2ed58ab51c3a8539a1"
+  },
+  "tiles": [
+    {
+      "slot_id": "slot-9",
+      "release_id": "swatch-1",
+      "utc": "2030-05-03T18:00:00Z",
+      "asset": {
+        "path": "cell-1.svg",
+        "sha256": "55574812b02f5d21ba5e645a209e1818fce5a34abec63da1fc560d759a61df21"
+      },
+      "caption": "Palette study 1. Use flax (#ffe6aa) as a print swatch.",
+      "caption_sha256": "cc128f0e3e375451a68ad1a29db61ff4265923093f82248c1cb117997c693978",
+      "alt_text": "Solid flax square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 1,
+      "column": 1,
+      "visual_index": 1,
+      "transmission_index": 9
+    },
+    {
+      "slot_id": "slot-8",
+      "release_id": "swatch-2",
+      "utc": "2030-05-03T14:00:00Z",
+      "asset": {
+        "path": "cell-2.svg",
+        "sha256": "1ea00e35364225178cbb6e408a0d43bee78ec00d97348ac39c89f2fcbd4ad992"
+      },
+      "caption": "Palette study 2. Use apricot (#ffba64) as a print swatch.",
+      "caption_sha256": "d0e83091a93ca10ecfe85722ccc649455e745c8df295c314a19c198fd982452e",
+      "alt_text": "Solid apricot square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 1,
+      "column": 2,
+      "visual_index": 2,
+      "transmission_index": 8
+    },
+    {
+      "slot_id": "slot-7",
+      "release_id": "swatch-3",
+      "utc": "2030-05-03T10:00:00Z",
+      "asset": {
+        "path": "cell-3.svg",
+        "sha256": "8013d34c72c72c5152ad16b8d183efa30d010a8639afc9b91cfe75ec56181bb7"
+      },
+      "caption": "Palette study 3. Use copper (#ec7648) as a print swatch.",
+      "caption_sha256": "c091ad81dad2042b5bcbf6773579432d8966307bec5c5bc2b582f6afde4150b1",
+      "alt_text": "Solid copper square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 1,
+      "column": 3,
+      "visual_index": 3,
+      "transmission_index": 7
+    },
+    {
+      "slot_id": "slot-6",
+      "release_id": "swatch-4",
+      "utc": "2030-05-02T18:00:00Z",
+      "asset": {
+        "path": "cell-4.svg",
+        "sha256": "ad0b2155b969bef35b78dd8af4e5294c4eed61c6be4e104c01b5fc192fc90c2c"
+      },
+      "caption": "Palette study 4. Use coral (#ce5046) as a print swatch.",
+      "caption_sha256": "36cb50ae68afd4a699f86025048989a9386c8dc830ba25ce789c1c0e34d0ef39",
+      "alt_text": "Solid coral square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 2,
+      "column": 1,
+      "visual_index": 4,
+      "transmission_index": 6
+    },
+    {
+      "slot_id": "slot-5",
+      "release_id": "swatch-5",
+      "utc": "2030-05-02T14:00:00Z",
+      "asset": {
+        "path": "cell-5.svg",
+        "sha256": "82fecb9789d88d0312848380c2d6143ed5b6bb7663fdd90b04144cadbbd0393c"
+      },
+      "caption": "Palette study 5. Use berry (#aa374b) as a print swatch.",
+      "caption_sha256": "e281accf805c05a5e3e43dd717d8a5c9ee02ad2217ada45d28dd479148e13a2d",
+      "alt_text": "Solid berry square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 2,
+      "column": 2,
+      "visual_index": 5,
+      "transmission_index": 5
+    },
+    {
+      "slot_id": "slot-4",
+      "release_id": "swatch-6",
+      "utc": "2030-05-02T10:00:00Z",
+      "asset": {
+        "path": "cell-6.svg",
+        "sha256": "ef89bc424bce86c950f09fea3ca2e56f55f9717e9531f41cdf9d82d7efe21eec"
+      },
+      "caption": "Palette study 6. Use plum (#723858) as a print swatch.",
+      "caption_sha256": "91d5633697d8a919fc6129bdaa3b0746330790167d0a9b33e5e8e9b84485c120",
+      "alt_text": "Solid plum square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 2,
+      "column": 3,
+      "visual_index": 6,
+      "transmission_index": 4
+    },
+    {
+      "slot_id": "slot-3",
+      "release_id": "swatch-7",
+      "utc": "2030-05-01T18:00:00Z",
+      "asset": {
+        "path": "cell-7.svg",
+        "sha256": "e04fdc5e6f027bd089b5f90c0e7b5da748c293a0b35456ea59263a13fc37d767"
+      },
+      "caption": "Palette study 7. Use indigo (#474572) as a print swatch.",
+      "caption_sha256": "8c2b47bcf4edd5760b5eb230bba0399c833a84502b42eb71e576724969cb2871",
+      "alt_text": "Solid indigo square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 3,
+      "column": 1,
+      "visual_index": 7,
+      "transmission_index": 3
+    },
+    {
+      "slot_id": "slot-2",
+      "release_id": "swatch-8",
+      "utc": "2030-05-01T14:00:00Z",
+      "asset": {
+        "path": "cell-8.svg",
+        "sha256": "fd537796c57e235856bc054af92c6467cdec541701afde8ef5b9369a20781422"
+      },
+      "caption": "Palette study 8. Use slate (#2d4960) as a print swatch.",
+      "caption_sha256": "b10c6ae249dadd4a9a2f29e2ba35047b7421c63fe3d831550495c7cb97c92c8f",
+      "alt_text": "Solid slate square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 3,
+      "column": 2,
+      "visual_index": 8,
+      "transmission_index": 2
+    },
+    {
+      "slot_id": "slot-1",
+      "release_id": "swatch-9",
+      "utc": "2030-05-01T10:00:00Z",
+      "asset": {
+        "path": "cell-9.svg",
+        "sha256": "f9d68777f67f485c9e248ab3d073382e1b0160b2b68cd9b858ce480af651780c"
+      },
+      "caption": "Palette study 9. Use deep teal (#193643) as a print swatch.",
+      "caption_sha256": "d0019e55c6bad505e2739decd900f7745c63f8c142d721f28159080edda76502",
+      "alt_text": "Solid deep teal square.",
+      "standalone_value_verified": true,
+      "native_id": null,
+      "row": 3,
+      "column": 3,
+      "visual_index": 9,
+      "transmission_index": 1
+    }
+  ],
+  "existing": []
+}

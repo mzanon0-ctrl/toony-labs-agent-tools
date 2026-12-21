@@ -1,0 +1,28 @@
+{
+  "target": "demo-desk",
+  "as_of": "2030-06-01T08:00:00Z",
+  "observed_at": "2030-06-01T07:56:00Z",
+  "scheduled_complete": true,
+  "published_complete": true,
+  "candidate": {
+    "release_id": "demo-3",
+    "message": "How does a sundial tell time?",
+    "publish_at": "2030-06-01T10:00:00Z",
+    "approval_ref": "sample-proof-3",
+    "queue_review_ref": "sample-queue-3"
+  },
+  "scheduled": [
+    {
+      "id": "slot-two",
+      "message": "A map of the moon",
+      "publish_at": "2030-06-01T09:00:00Z"
+    }
+  ],
+  "published": [
+    {
+      "id": "slot-one",
+      "message": "A view of the harbour"
+    }
+  ],
+  "ledger": []
+}

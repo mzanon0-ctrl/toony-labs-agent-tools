@@ -1,0 +1,20 @@
+{
+  "slots": [
+    {
+      "channel": "demo-desk",
+      "slot_id": "early",
+      "release_id": "demo-1",
+      "caption_id": "caption-am",
+      "asset_id": null,
+      "local": "2025-03-30T01:30"
+    },
+    {
+      "channel": "demo-desk",
+      "slot_id": "late",
+      "release_id": "demo-2",
+      "caption_id": "caption-pm",
+      "asset_id": "demo-art",
+      "local": "2025-03-30T03:30"
+    }
+  ]
+}

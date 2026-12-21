@@ -1,12 +1,19 @@
 # TOONY LABS agent tools
 
-Choose an existing capability, build an agent-readable website or check that a disclosed promotion matches its saved HTML. All three tools work offline. Each directory is a portable Agent Skill. Bring a local Python interpreter and a host that can run a process when you want to execute the examples.
+Choose an existing capability, build an agent-readable website or check that a disclosed promotion matches its saved HTML. All eight tools work offline. Each directory is a portable Agent Skill. Bring a local Python interpreter and a host that can run a process when you want to execute the examples.
 
 | Skill | First result | Version |
 | --- | --- | --- |
 | [GRÅFANE RADAR](skills/grafane-radar/SKILL.md) | Check whether a local EPUB inspector already satisfies an editor's acceptance criteria | 0.1.0 |
 | [SYNAPSE Foundations](skills/synapse-foundations/SKILL.md) | Generate and open a bilingual website with eight edition manifests | 1.0.0 |
 | [PROMOMAP](skills/promomap/README.md) | Check disclosures, product links and placement identities on two saved pages | 0.1.0 |
+| [SCM Preflight](skills/scm-preflight/README.md) | Check a proposed text release against occupied slots and unresolved reservations. | 0.1.0 |
+| [Channel Clock](skills/channel-clock/README.md) | Check local-day limits, repeated media and real elapsed time across clock changes. | 0.1.0 |
+| [Channel Catalogue](skills/channel-catalogue/README.md) | Reconcile repeated feed rows against direct IDs and find incomplete translations. | 0.1.0 |
+| [DIALwheel](skills/dialwheel/README.md) | Verify four approved topic roles, localized labels and aggregate hashtag spellings. | 0.1.0 |
+| [MOSAIK](skills/mosaik/README.md) | Check a nine-panel grid and prepare an ordered private plan or hold the entire group. | 0.1.0 |
+
+Use the [editorial installation and permissions guide](qualification/EDITORIAL.md) for a single verified copy. No sign-in or API grant is used by these local checks.
 
 ## Try a pinned checkout
 
